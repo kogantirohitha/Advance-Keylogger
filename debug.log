@@ -1,0 +1,303 @@
+2025-04-22 16:21:27,776 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 16:21:28,095 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 16:48:58,627 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 16:48:58,934 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 16:58:05,515 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 16:58:05,825 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:07:44,259 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:07:44,576 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:08:59,253 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:08:59,568 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:12:23,420 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:12:23,746 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:13:14,427 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:13:15,183 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:21:21,987 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:21:22,304 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:28:34,788 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:28:35,105 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:36:47,452 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:36:47,752 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:40:42,968 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:40:43,298 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:42:29,779 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:42:30,108 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:44:57,702 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:44:58,022 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:45:08,646 - INFO - Mouse moved to (774, 509)
+2025-04-22 17:45:08,739 - INFO - Mouse clicked at (774, 509) with Button.left
+2025-04-22 17:45:09,967 - INFO - Key 'b' pressed
+2025-04-22 17:45:10,271 - INFO - Key 'k' pressed
+2025-04-22 17:45:10,611 - INFO - Key 'b' pressed
+2025-04-22 17:45:10,857 - INFO - Key 'k' pressed
+2025-04-22 17:45:11,257 - INFO - Key 'h' pressed
+2025-04-22 17:45:11,556 - INFO - Key 'k' pressed
+2025-04-22 17:45:11,959 - INFO - Key 'h' pressed
+2025-04-22 17:45:12,219 - INFO - Key 'k' pressed
+2025-04-22 17:45:12,644 - INFO - Key 'k' pressed
+2025-04-22 17:45:12,857 - INFO - Key 'h' pressed
+2025-04-22 17:45:12,969 - INFO - Key 'k' pressed
+2025-04-22 17:45:13,490 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:13,999 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,027 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,057 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,087 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,116 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,147 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,177 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,208 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,237 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,268 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,298 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,330 - INFO - Special Key 'Key.backspace' pressed
+2025-04-22 17:45:14,867 - INFO - Mouse moved to (781, 509)
+2025-04-22 17:45:14,867 - INFO - Mouse moved to (801, 504)
+2025-04-22 17:45:14,874 - INFO - Mouse moved to (810, 499)
+2025-04-22 17:45:14,878 - INFO - Mouse moved to (820, 495)
+2025-04-22 17:45:14,886 - INFO - Mouse moved to (831, 490)
+2025-04-22 17:45:14,892 - INFO - Mouse moved to (842, 484)
+2025-04-22 17:45:14,899 - INFO - Mouse moved to (855, 477)
+2025-04-22 17:45:14,906 - INFO - Mouse moved to (868, 470)
+2025-04-22 17:45:14,915 - INFO - Mouse moved to (879, 463)
+2025-04-22 17:45:14,921 - INFO - Mouse moved to (889, 458)
+2025-04-22 17:45:14,929 - INFO - Mouse moved to (900, 451)
+2025-04-22 17:45:14,936 - INFO - Mouse moved to (910, 445)
+2025-04-22 17:45:14,943 - INFO - Mouse moved to (920, 440)
+2025-04-22 17:45:14,950 - INFO - Mouse moved to (931, 436)
+2025-04-22 17:45:14,957 - INFO - Mouse moved to (941, 431)
+2025-04-22 17:45:14,981 - INFO - Mouse moved to (950, 428)
+2025-04-22 17:45:14,981 - INFO - Mouse moved to (971, 421)
+2025-04-22 17:45:14,986 - INFO - Mouse moved to (983, 416)
+2025-04-22 17:45:14,993 - INFO - Mouse moved to (996, 410)
+2025-04-22 17:45:15,000 - INFO - Mouse moved to (1012, 403)
+2025-04-22 17:45:15,007 - INFO - Mouse moved to (1023, 396)
+2025-04-22 17:45:15,014 - INFO - Mouse moved to (1034, 390)
+2025-04-22 17:45:15,022 - INFO - Mouse moved to (1044, 385)
+2025-04-22 17:45:15,030 - INFO - Mouse moved to (1054, 381)
+2025-04-22 17:45:15,036 - INFO - Mouse moved to (1062, 377)
+2025-04-22 17:45:15,044 - INFO - Mouse moved to (1068, 373)
+2025-04-22 17:45:15,051 - INFO - Mouse moved to (1075, 371)
+2025-04-22 17:45:15,058 - INFO - Mouse moved to (1078, 371)
+2025-04-22 17:45:15,065 - INFO - Mouse moved to (1084, 369)
+2025-04-22 17:45:15,072 - INFO - Mouse moved to (1091, 367)
+2025-04-22 17:45:15,079 - INFO - Mouse moved to (1096, 365)
+2025-04-22 17:45:15,087 - INFO - Mouse moved to (1103, 363)
+2025-04-22 17:45:15,094 - INFO - Mouse moved to (1111, 361)
+2025-04-22 17:45:15,101 - INFO - Mouse moved to (1118, 359)
+2025-04-22 17:45:15,108 - INFO - Mouse moved to (1126, 357)
+2025-04-22 17:45:15,116 - INFO - Mouse moved to (1134, 354)
+2025-04-22 17:45:15,122 - INFO - Mouse moved to (1142, 352)
+2025-04-22 17:45:15,129 - INFO - Mouse moved to (1149, 349)
+2025-04-22 17:45:15,137 - INFO - Mouse moved to (1160, 342)
+2025-04-22 17:45:15,144 - INFO - Mouse moved to (1181, 329)
+2025-04-22 17:45:15,152 - INFO - Mouse moved to (1199, 320)
+2025-04-22 17:45:15,159 - INFO - Mouse moved to (1230, 296)
+2025-04-22 17:45:15,165 - INFO - Mouse moved to (1252, 281)
+2025-04-22 17:45:15,173 - INFO - Mouse moved to (1285, 255)
+2025-04-22 17:45:15,180 - INFO - Mouse moved to (1305, 240)
+2025-04-22 17:45:15,187 - INFO - Mouse moved to (1336, 212)
+2025-04-22 17:45:15,194 - INFO - Mouse moved to (1356, 193)
+2025-04-22 17:45:15,203 - INFO - Mouse moved to (1379, 176)
+2025-04-22 17:45:15,209 - INFO - Mouse moved to (1394, 160)
+2025-04-22 17:45:15,217 - INFO - Mouse moved to (1409, 147)
+2025-04-22 17:45:15,223 - INFO - Mouse moved to (1421, 135)
+2025-04-22 17:45:15,231 - INFO - Mouse moved to (1434, 124)
+2025-04-22 17:45:15,238 - INFO - Mouse moved to (1447, 116)
+2025-04-22 17:45:15,246 - INFO - Mouse moved to (1461, 107)
+2025-04-22 17:45:15,253 - INFO - Mouse moved to (1479, 99)
+2025-04-22 17:45:15,261 - INFO - Mouse moved to (1488, 95)
+2025-04-22 17:45:15,267 - INFO - Mouse moved to (1500, 88)
+2025-04-22 17:45:15,274 - INFO - Mouse moved to (1507, 85)
+2025-04-22 17:45:15,282 - INFO - Mouse moved to (1514, 81)
+2025-04-22 17:45:15,289 - INFO - Mouse moved to (1520, 77)
+2025-04-22 17:45:15,296 - INFO - Mouse moved to (1524, 75)
+2025-04-22 17:45:15,303 - INFO - Mouse moved to (1528, 73)
+2025-04-22 17:45:15,310 - INFO - Mouse moved to (1530, 72)
+2025-04-22 17:45:15,317 - INFO - Mouse moved to (1532, 69)
+2025-04-22 17:45:15,324 - INFO - Mouse moved to (1535, 68)
+2025-04-22 17:45:15,332 - INFO - Mouse moved to (1536, 67)
+2025-04-22 17:45:15,338 - INFO - Mouse moved to (1536, 67)
+2025-04-22 17:45:15,346 - INFO - Mouse moved to (1537, 66)
+2025-04-22 17:45:15,353 - INFO - Mouse moved to (1539, 65)
+2025-04-22 17:45:15,360 - INFO - Mouse moved to (1540, 65)
+2025-04-22 17:45:15,368 - INFO - Mouse moved to (1540, 64)
+2025-04-22 17:45:15,375 - INFO - Mouse moved to (1541, 63)
+2025-04-22 17:45:15,382 - INFO - Mouse moved to (1541, 62)
+2025-04-22 17:45:15,389 - INFO - Mouse moved to (1541, 62)
+2025-04-22 17:45:15,404 - INFO - Mouse moved to (1541, 61)
+2025-04-22 17:45:15,418 - INFO - Mouse moved to (1541, 61)
+2025-04-22 17:45:15,433 - INFO - Mouse moved to (1541, 60)
+2025-04-22 17:45:15,454 - INFO - Mouse moved to (1541, 60)
+2025-04-22 17:45:15,469 - INFO - Mouse moved to (1541, 59)
+2025-04-22 17:45:15,477 - INFO - Mouse moved to (1541, 59)
+2025-04-22 17:45:15,484 - INFO - Mouse moved to (1541, 57)
+2025-04-22 17:45:15,490 - INFO - Mouse moved to (1540, 56)
+2025-04-22 17:45:15,498 - INFO - Mouse moved to (1540, 55)
+2025-04-22 17:45:15,505 - INFO - Mouse moved to (1538, 53)
+2025-04-22 17:45:15,512 - INFO - Mouse moved to (1536, 52)
+2025-04-22 17:45:15,520 - INFO - Mouse moved to (1534, 48)
+2025-04-22 17:45:15,527 - INFO - Mouse moved to (1533, 46)
+2025-04-22 17:45:15,534 - INFO - Mouse moved to (1532, 45)
+2025-04-22 17:45:15,541 - INFO - Mouse moved to (1529, 41)
+2025-04-22 17:45:15,548 - INFO - Mouse moved to (1527, 40)
+2025-04-22 17:45:15,555 - INFO - Mouse moved to (1525, 39)
+2025-04-22 17:45:15,563 - INFO - Mouse moved to (1524, 36)
+2025-04-22 17:45:15,569 - INFO - Mouse moved to (1522, 34)
+2025-04-22 17:45:15,577 - INFO - Mouse moved to (1520, 33)
+2025-04-22 17:45:15,583 - INFO - Mouse moved to (1520, 31)
+2025-04-22 17:45:15,592 - INFO - Mouse moved to (1519, 30)
+2025-04-22 17:45:15,599 - INFO - Mouse moved to (1518, 29)
+2025-04-22 17:45:15,606 - INFO - Mouse moved to (1518, 28)
+2025-04-22 17:45:15,613 - INFO - Mouse moved to (1517, 27)
+2025-04-22 17:45:15,620 - INFO - Mouse moved to (1516, 27)
+2025-04-22 17:45:15,627 - INFO - Mouse moved to (1515, 26)
+2025-04-22 17:45:15,635 - INFO - Mouse moved to (1515, 26)
+2025-04-22 17:45:15,642 - INFO - Mouse moved to (1514, 25)
+2025-04-22 17:45:15,649 - INFO - Mouse moved to (1514, 25)
+2025-04-22 17:45:15,657 - INFO - Mouse moved to (1513, 25)
+2025-04-22 17:45:15,663 - INFO - Mouse moved to (1512, 24)
+2025-04-22 17:45:15,670 - INFO - Mouse moved to (1512, 24)
+2025-04-22 17:45:15,678 - INFO - Mouse moved to (1511, 23)
+2025-04-22 17:45:15,685 - INFO - Mouse moved to (1510, 23)
+2025-04-22 17:45:15,699 - INFO - Mouse moved to (1510, 23)
+2025-04-22 17:45:15,707 - INFO - Mouse moved to (1510, 22)
+2025-04-22 17:45:15,728 - INFO - Mouse moved to (1509, 22)
+2025-04-22 17:45:15,742 - INFO - Mouse moved to (1509, 22)
+2025-04-22 17:45:15,945 - INFO - Mouse clicked at (1509, 22) with Button.left
+2025-04-22 17:45:16,701 - INFO - Mouse moved to (1509, 22)
+2025-04-22 17:45:16,708 - INFO - Mouse moved to (1509, 22)
+2025-04-22 17:45:16,716 - INFO - Mouse moved to (1509, 22)
+2025-04-22 17:45:16,722 - INFO - Mouse moved to (1509, 23)
+2025-04-22 17:45:16,730 - INFO - Mouse moved to (1509, 23)
+2025-04-22 17:45:16,737 - INFO - Mouse moved to (1509, 24)
+2025-04-22 17:45:16,744 - INFO - Mouse moved to (1509, 25)
+2025-04-22 17:45:16,751 - INFO - Mouse moved to (1509, 25)
+2025-04-22 17:45:16,758 - INFO - Mouse clicked at (1509, 25) with Button.left
+2025-04-22 17:47:41,351 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:47:41,661 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:52:07,846 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:52:08,157 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:53:08,178 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:53:08,499 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:55:23,386 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:55:23,700 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:55:53,970 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:55:54,295 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 17:56:40,641 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 17:56:40,942 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:08:01,491 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:08:01,821 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:19:28,948 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:19:29,269 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:22:50,961 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:22:51,284 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:28:04,262 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:28:04,575 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:28:15,039 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:28:15,358 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:29:11,079 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:29:11,399 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:31:17,783 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:31:18,091 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:33:39,064 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:33:39,390 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:35:26,595 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:35:26,916 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:43:10,743 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:43:11,056 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:44:04,386 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:44:04,701 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:50:30,553 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:50:30,865 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 18:56:23,076 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 18:56:23,389 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:00:12,032 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:00:12,364 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:23:19,434 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:23:20,211 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:23:30,653 - ERROR - Encryption error for D:\Keylogger\Python\audio.wav: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:23:30,776 - ERROR - Encryption error for D:\Keylogger\Python\screenshot.png: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:28:18,954 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:28:19,433 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:28:30,058 - ERROR - Encryption error for D:\Keylogger\Python\audio.wav: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:28:30,130 - ERROR - Encryption error for D:\Keylogger\Python\screenshot.png: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:32:17,609 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:32:17,927 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:32:28,377 - ERROR - Encryption error for D:\Keylogger\Python\audio.wav: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:32:28,454 - ERROR - Encryption error for D:\Keylogger\Python\screenshot.png: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:33:29,512 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:33:29,839 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:33:40,360 - ERROR - Encryption error for D:\Keylogger\Python\audio.wav: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:33:40,456 - ERROR - Encryption error for D:\Keylogger\Python\screenshot.png: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:40:11,266 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 19:40:11,736 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 19:40:22,284 - ERROR - Encryption error for D:\Keylogger\Python\audio.wav: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 19:40:22,389 - ERROR - Encryption error for D:\Keylogger\Python\screenshot.png: can only concatenate str (not "bytes") to str
+Traceback (most recent call last):
+  File "D:\Keylogger\Python\Advanced Keylogger.py", line 72, in encrypt_and_save
+    full_data = current_data + data
+                ~~~~~~~~~~~~~^~~~~~
+TypeError: can only concatenate str (not "bytes") to str
+2025-04-22 20:15:30,033 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 20:15:30,393 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-22 20:22:10,485 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-22 20:22:10,992 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-04-24 15:45:39,168 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-04-24 15:45:39,491 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 15
+2025-05-02 16:27:34,522 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-05-02 16:27:35,018 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14
+2025-05-02 16:43:17,278 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-05-02 16:43:17,678 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14
+2025-05-02 16:48:55,617 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-05-02 16:48:55,947 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14
+2025-05-02 16:49:41,795 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-05-02 16:49:42,093 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14
+2025-05-06 11:14:57,351 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-05-06 11:14:57,815 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14
+2025-07-12 15:40:57,049 - DEBUG - Starting new HTTPS connection (1): api.ipify.org:443
+2025-07-12 15:40:57,339 - DEBUG - https://api.ipify.org:443 "GET / HTTP/1.1" 200 14

@@ -1,0 +1,90 @@
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.157
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.5
+Public IP: 103.174.160.102
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.52
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.52
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.52
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.52
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.7
+Public IP: 103.174.160.66
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
+Hostname: LAPTOP-GGJP0DV4
+Private IP: 192.168.1.15
+Public IP: 103.174.160.61
+Processor: Intel64 Family 6 Model 186 Stepping 2, GenuineIntel
+System: Windows 10.0.22631
+Machine: AMD64
